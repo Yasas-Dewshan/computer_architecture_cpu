@@ -19,7 +19,10 @@ module control_unit(
     output reg jump,
 
     // BEQ and BNE signal
-    output reg branch
+    output reg branch,
+
+    // Shifting direction signal
+    output reg direction
 
 );
 
@@ -44,6 +47,9 @@ always @(*) begin
 
     // beq=0 by default
     branch = 1'b0;
+
+    // direction=x by default as 1,0 both has different meanings
+    direction = 1'bx;
 
 
     // Checking each opcode case and assigning control signals accordinglyx 
@@ -131,6 +137,7 @@ always @(*) begin
             select = 3'b100;
             im = 1'b1;      // Need the immediate signal to read the shift amount correctly
             write_enable = 1'b1;
+            direction = 1'b0;       // Left shifting signal
 
         end
 
@@ -139,9 +146,10 @@ always @(*) begin
         8'b00001110: begin
 
             // New select signal for srl
-            select = 3'b101;
+            select = 3'b100;
             im = 1'b1;  
             write_enable = 1'b1;
+            direction = 1'b1;       // Right shifting signal
 
         end
 
@@ -161,6 +169,13 @@ always @(*) begin
             select = 3'b110;
             write_enable = 1'b1;
 
+        end
+
+        // ror
+        8'b00010001: begin 
+            
+            select = 3'b101;
+            write_enable = 1'b1;
         end
 
 

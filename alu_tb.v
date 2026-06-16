@@ -3,6 +3,7 @@ module alu_tb;
     reg [7:0] DATA1;
     reg [7:0] DATA2;
     reg [2:0] SELECT;
+    reg DIRECTION;
 
     wire [7:0] RESULT;
     wire ZERO;
@@ -11,6 +12,7 @@ module alu_tb;
         .DATA1(DATA1),
         .DATA2(DATA2),
         .SELECT(SELECT),
+        .DIRECTION(DIRECTION),
         .RESULT(RESULT),
         .ZERO(ZERO)
     );
@@ -81,13 +83,15 @@ module alu_tb;
         // DATA1 = 8'b00010110;
         // DATA2 = 8'd2;
         // SELECT = 3'b100;
+        // DIRECTION = 1'b0;
         // #10;
 
 
         // // SRL 
         // DATA1 = 8'b00010110;
         // DATA2 = 8'd2;
-        // SELECT = 3'b101;
+        // SELECT = 3'b100;
+        // DIRECTION = 1'b1;
         // #10;
 
         // // mul
@@ -102,16 +106,29 @@ module alu_tb;
         // SELECT = 3'b110;
         // #10;
 
-        // sra1
-        DATA1 = 8'b10010000;
-        DATA2 = 8'd2;
-        SELECT = 3'b111;
+        // // sra1
+        // DATA1 = 8'b10010000;
+        // DATA2 = 8'd2;
+        // SELECT = 3'b111;
+        // #10;
+
+        // // sra2 positive
+        // DATA1 = 8'b01100000;
+        // DATA2 = 8'd2;
+        // SELECT = 3'b110;
+        // #10;
+
+
+        // ror 1
+        DATA1 = 8'b10010110;
+        DATA2 = 8'd1;
+        SELECT = 3'b101;
         #10;
 
-        // sra2 positive
-        DATA1 = 8'b01100000;
+        // ror 2
+        DATA1 = 8'b10010110;
         DATA2 = 8'd2;
-        SELECT = 3'b110;
+        SELECT = 3'b101;
         #10;
 
         $finish;

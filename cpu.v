@@ -116,7 +116,8 @@ module cpu(
         .im(im_select),
         .sub(sub),
         .jump(jump),
-        .branch(branch)
+        .branch(branch),
+        .direction(direction)
     );
 
 
@@ -171,6 +172,7 @@ module cpu(
         .DATA1(data1),
         .DATA2(alu_data2),
         .RESULT(alu_result),
+        .DIRECTION(direction),
         .SELECT(select),
         .ZERO(zero)
     );

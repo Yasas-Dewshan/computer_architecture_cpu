@@ -1,4 +1,4 @@
-module alu(DATA1, DATA2, RESULT, SELECT, ZERO);
+module alu(DATA1, DATA2, RESULT, SELECT, DIRECTION, ZERO);
 
     // 8 bit inputs
     input [7:0] DATA1;
@@ -6,6 +6,9 @@ module alu(DATA1, DATA2, RESULT, SELECT, ZERO);
 
     // Selector input for the function
     input [2:0] SELECT;
+
+    // Direction control signal
+    input DIRECTION;
 
     // Output stored to a register
     output reg [7:0] RESULT;
@@ -18,10 +21,10 @@ module alu(DATA1, DATA2, RESULT, SELECT, ZERO);
     wire [7:0] and_out;
     wire [7:0] or_out;
     wire [7:0] forward_out;
-    wire [7:0] sll_out;
-    wire [7:0] srl_out;
+    wire [7:0] shift_out;
     wire [7:0] mul_out;
     wire [7:0] sra_out;
+    wire [7:0] ror_out;
 
 
     // Start the modules at the same time
@@ -30,6 +33,10 @@ module alu(DATA1, DATA2, RESULT, SELECT, ZERO);
         .DATA2(DATA2),
         .RESULT(forward_out)
     );
+
+
+
+    // ALL IMPLEMENTED MODULES IN THE ALU 
 
     // Add
     add_module u2 (
@@ -52,33 +59,37 @@ module alu(DATA1, DATA2, RESULT, SELECT, ZERO);
         .RESULT(or_out)
     );
 
-    // Sll
-    shift_left_module u5 (
-        .DATA(DATA1),
-        .SHIFT(DATA2),
-        .RESULT(sll_out)
-    );
-
-    // Srl
-    shift_right_module u6 (
-        .DATA(DATA1),
-        .SHIFT(DATA2),
-        .RESULT(srl_out)
+    // Both shifts
+    shift_module u5 (
+        .DATA1(DATA1),
+        .DATA2(DATA2),
+        .DIRECTION(DIRECTION),
+        .RESULT(shift_out)
     );
 
     // Mul
-    mul_module u7 (
+    mul_module u6 (
         .DATA1(DATA1),
         .DATA2(DATA2),
         .RESULT(mul_out)
     );
 
     // sra
-    sra_module sra1(
+    sra_module u7 (
         .DATA1(DATA1),
         .DATA2(DATA2),
         .RESULT(sra_out)
     );
+
+    // ror
+    ror_module u8 (
+        .DATA1(DATA1),
+        .DATA2(DATA2),
+        .RESULT(ror_out)
+    );
+
+
+
 
 
 
@@ -100,15 +111,15 @@ module alu(DATA1, DATA2, RESULT, SELECT, ZERO);
 
             3'b011: RESULT = or_out;
 
-            3'b100: RESULT = sll_out;
+            3'b100: RESULT = shift_out;
 
-            3'b101: RESULT = srl_out;
+            3'b101: RESULT = ror_out;
 
             3'b110: RESULT = mul_out;
 
             3'b111: RESULT = sra_out;
 
-            default: RESULT = 8'bxxxxxxxx; // Invalid selector handle
+            default: RESULT = 8'b00000000; // Invalid selector handle
 
         endcase
 

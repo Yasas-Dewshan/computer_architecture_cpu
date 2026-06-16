@@ -1,5 +1,5 @@
 $date
-	Tue Jun 16 09:27:05 2026
+	Tue Jun 16 19:03:09 2026
 $end
 $version
 	Icarus Verilog
@@ -35,57 +35,57 @@ $var wire 32 5 jump_target [31:0] $end
 $var wire 1 6 jump $end
 $var wire 8 7 immediate [7:0] $end
 $var wire 1 8 im_select $end
-$var wire 8 9 data2 [7:0] $end
-$var wire 8 : data1 [7:0] $end
-$var wire 1 ; branch $end
-$var wire 8 < alu_result [7:0] $end
-$var wire 8 = alu_data2 [7:0] $end
-$var reg 32 > PC [31:0] $end
+$var wire 1 9 direction $end
+$var wire 8 : data2 [7:0] $end
+$var wire 8 ; data1 [7:0] $end
+$var wire 1 < branch $end
+$var wire 8 = alu_result [7:0] $end
+$var wire 8 > alu_data2 [7:0] $end
+$var reg 32 ? PC [31:0] $end
 $scope module alu_unit $end
-$var wire 8 ? DATA2 [7:0] $end
-$var wire 8 @ srl_out [7:0] $end
-$var wire 8 A sll_out [7:0] $end
-$var wire 8 B or_out [7:0] $end
-$var wire 8 C mul_out [7:0] $end
-$var wire 8 D forward_out [7:0] $end
-$var wire 8 E and_out [7:0] $end
-$var wire 8 F add_out [7:0] $end
+$var wire 8 @ DATA2 [7:0] $end
+$var wire 8 A sra_out [7:0] $end
+$var wire 8 B shift_out [7:0] $end
+$var wire 8 C ror_out [7:0] $end
+$var wire 8 D or_out [7:0] $end
+$var wire 8 E mul_out [7:0] $end
+$var wire 8 F forward_out [7:0] $end
+$var wire 8 G and_out [7:0] $end
+$var wire 8 H add_out [7:0] $end
 $var wire 1 ) ZERO $end
-$var wire 3 G SELECT [2:0] $end
-$var wire 8 H DATA1 [7:0] $end
-$var reg 8 I RESULT [7:0] $end
+$var wire 3 I SELECT [2:0] $end
+$var wire 1 9 DIRECTION $end
+$var wire 8 J DATA1 [7:0] $end
+$var reg 8 K RESULT [7:0] $end
 $scope module u1 $end
-$var wire 8 J DATA2 [7:0] $end
-$var wire 8 K RESULT [7:0] $end
-$upscope $end
-$scope module u2 $end
 $var wire 8 L DATA2 [7:0] $end
 $var wire 8 M RESULT [7:0] $end
-$var wire 8 N DATA1 [7:0] $end
+$upscope $end
+$scope module u2 $end
+$var wire 8 N DATA2 [7:0] $end
+$var wire 8 O RESULT [7:0] $end
+$var wire 8 P DATA1 [7:0] $end
 $upscope $end
 $scope module u3 $end
-$var wire 8 O DATA2 [7:0] $end
-$var wire 8 P RESULT [7:0] $end
-$var wire 8 Q DATA1 [7:0] $end
+$var wire 8 Q DATA2 [7:0] $end
+$var wire 8 R RESULT [7:0] $end
+$var wire 8 S DATA1 [7:0] $end
 $upscope $end
 $scope module u4 $end
-$var wire 8 R DATA2 [7:0] $end
-$var wire 8 S RESULT [7:0] $end
-$var wire 8 T DATA1 [7:0] $end
+$var wire 8 T DATA2 [7:0] $end
+$var wire 8 U RESULT [7:0] $end
+$var wire 8 V DATA1 [7:0] $end
 $upscope $end
 $scope module u5 $end
-$var wire 8 U SHIFT [7:0] $end
-$var wire 8 V DATA [7:0] $end
-$var reg 8 W RESULT [7:0] $end
-$var integer 32 X i [31:0] $end
+$var wire 8 W DATA2 [7:0] $end
+$var wire 1 9 DIRECTION $end
+$var wire 8 X DATA1 [7:0] $end
+$var reg 8 Y RESULT [7:0] $end
+$var reg 8 Z temp [7:0] $end
+$var integer 32 [ i [31:0] $end
+$var integer 32 \ j [31:0] $end
 $upscope $end
 $scope module u6 $end
-$var wire 8 Y SHIFT [7:0] $end
-$var wire 8 Z DATA [7:0] $end
-$var reg 8 [ RESULT [7:0] $end
-$var integer 32 \ i [31:0] $end
-$upscope $end
-$scope module u7 $end
 $var wire 8 ] DATA2 [7:0] $end
 $var wire 8 ^ DATA1 [7:0] $end
 $var reg 8 _ RESULT [7:0] $end
@@ -93,35 +93,52 @@ $var reg 16 ` shifted [15:0] $end
 $var reg 16 a temp [15:0] $end
 $var integer 32 b i [31:0] $end
 $upscope $end
+$scope module u7 $end
+$var wire 8 c DATA2 [7:0] $end
+$var wire 8 d DATA1 [7:0] $end
+$var reg 8 e RESULT [7:0] $end
+$var reg 1 f sign_bit $end
+$var reg 8 g temp [7:0] $end
+$var integer 32 h i [31:0] $end
+$var integer 32 i j [31:0] $end
+$upscope $end
+$scope module u8 $end
+$var wire 8 j DATA2 [7:0] $end
+$var wire 8 k DATA1 [7:0] $end
+$var reg 8 l RESULT [7:0] $end
+$var reg 8 m temp [7:0] $end
+$var integer 32 n i [31:0] $end
+$upscope $end
 $upscope $end
 $scope module cu $end
-$var wire 8 c opcode [7:0] $end
-$var reg 1 ; branch $end
+$var wire 8 o opcode [7:0] $end
+$var reg 1 < branch $end
+$var reg 1 9 direction $end
 $var reg 1 8 im $end
 $var reg 1 6 jump $end
-$var reg 3 d select [2:0] $end
+$var reg 3 p select [2:0] $end
 $var reg 1 - sub $end
 $var reg 1 * write_enable $end
 $upscope $end
 $scope module rf $end
 $var wire 1 # CLK $end
-$var wire 3 e READREG1 [2:0] $end
-$var wire 3 f READREG2 [2:0] $end
+$var wire 3 q READREG1 [2:0] $end
+$var wire 3 r READREG2 [2:0] $end
 $var wire 1 $ RESET $end
-$var wire 8 g WRITEDATA [7:0] $end
+$var wire 8 s WRITEDATA [7:0] $end
 $var wire 1 * WRITEENABLE $end
-$var wire 3 h WRITEREG [2:0] $end
-$var wire 8 i r0 [7:0] $end
-$var wire 8 j r1 [7:0] $end
-$var wire 8 k r2 [7:0] $end
-$var wire 8 l r3 [7:0] $end
-$var wire 8 m r4 [7:0] $end
-$var wire 8 n r5 [7:0] $end
-$var wire 8 o r6 [7:0] $end
-$var wire 8 p r7 [7:0] $end
-$var reg 8 q REGOUT1 [7:0] $end
-$var reg 8 r REGOUT2 [7:0] $end
-$var integer 32 s i [31:0] $end
+$var wire 3 t WRITEREG [2:0] $end
+$var wire 8 u r0 [7:0] $end
+$var wire 8 v r1 [7:0] $end
+$var wire 8 w r2 [7:0] $end
+$var wire 8 x r3 [7:0] $end
+$var wire 8 y r4 [7:0] $end
+$var wire 8 z r5 [7:0] $end
+$var wire 8 { r6 [7:0] $end
+$var wire 8 | r7 [7:0] $end
+$var reg 8 } REGOUT1 [7:0] $end
+$var reg 8 ~ REGOUT2 [7:0] $end
+$var integer 32 !" i [31:0] $end
 $upscope $end
 $upscope $end
 $upscope $end
@@ -131,6 +148,18 @@ $dumpall
 $end
 #0
 $dumpvars
+bx !"
+bx ~
+bx }
+bx |
+bx {
+bx z
+bx y
+bx x
+bx w
+bx v
+bx u
+bx t
 bx s
 bx r
 bx q
@@ -144,7 +173,7 @@ bx j
 bx i
 bx h
 bx g
-bx f
+xf
 bx e
 bx d
 bx c
@@ -186,10 +215,10 @@ bx @
 bx ?
 bx >
 bx =
-bx <
-x;
+x<
+bx ;
 bx :
-bx 9
+x9
 x8
 bx 7
 x6
@@ -218,22 +247,22 @@ $end
 #4
 1#
 #5
-b0 p
-b0 o
-b0 n
-b0 m
-b0 l
-b0 k
-b0 j
-b0 i
+b0 |
+b0 {
+b0 z
+b0 y
+b0 x
+b0 w
+b0 v
+b0 u
 b100 4
 b0 !
-b0 >
-b1000 s
+b0 ?
+b1000 !"
 #7
-b1 h
-b0 e
-b101 f
+b1 t
+b0 q
+b101 r
 b1 (
 b1 1
 b0 /
@@ -243,105 +272,122 @@ b10000000000000101 "
 b10000000000000101 %
 #8
 b100 2
-b1000 \
-b0xxx @
-b0xxx [
-b1000 X
-bx00000 A
-bx00000 W
+b0xxx B
+b0xxx Y
+b0xxx Z
+b111 \
+b101 [
 b0xxxxxxxx0000000 `
 b1000 b
 bx a
+b111 i
+b101 h
+b101 n
 0'
 0&
-b101 =
-b101 ?
-b101 J
+b101 >
+b101 @
 b101 L
-b101 O
-b101 R
-b101 U
-b101 Y
+b101 N
+b101 Q
+b101 T
+b101 W
 b101 ]
-0;
+b101 c
+b101 j
+0<
 06
 0-
 18
 1*
 b0 .
-b0 G
-b0 d
+b0 I
+b0 p
 b0 3
-b0 c
+b0 o
 0#
 #9
 0)
-b101 <
-b101 I
-b101 g
+b101 =
+b101 K
+b101 s
 b0 ,
-b1000 X
-b0 A
-b0 W
-b1000 \
-b0 @
-b0 [
-b0 C
+b0 B
+b0 Y
+b111 \
+b101 [
+b0 Z
+b0 E
 b0 _
 b0 `
 b1000 b
 b0 a
-b0x0x E
-b0x0x P
-bx1x1 B
-bx1x1 S
-b101 D
-b101 K
-b1000 5
-b0 9
-b0 r
-b0 :
-b0 H
-b0 N
-b0 Q
-b0 T
-b0 V
-b0 Z
-b0 ^
-b0 q
-#10
-b0 +
-b101 B
-b101 S
-b0 E
-b0 P
-0$
-#11
+b0 A
+b0 e
+b111 i
+b101 h
+0f
+b0 g
+b0 C
+b0 l
+b101 n
+b0 m
+b0x0x G
+b0x0x R
+bx1x1 D
+bx1x1 U
 b101 F
 b101 M
+b1000 5
+b0 :
+b0 ~
+b0 ;
+b0 J
+b0 P
+b0 S
+b0 V
+b0 X
+b0 ^
+b0 d
+b0 k
+b0 }
+#10
+b0 +
+b101 D
+b101 U
+b0 G
+b0 R
+0$
+#11
+b101 H
+b101 O
 #12
 1#
 #13
 b1000 2
 b1000 4
 b100 !
-b100 >
-b101 j
+b100 ?
+b101 v
 #15
-b1000 \
-b1000 X
+b111 \
+b11 [
 b1000 b
-b10 h
-b11 f
-b11 =
-b11 ?
-b11 J
+b111 i
+b11 h
+b11 n
+b10 t
+b11 r
+b11 >
+b11 @
 b11 L
-b11 O
-b11 R
-b11 U
-b11 Y
+b11 N
+b11 Q
+b11 T
+b11 W
 b11 ]
+b11 c
+b11 j
 b10 (
 b10 1
 b11 0
@@ -350,42 +396,46 @@ b1100 5
 b100000000000000011 "
 b100000000000000011 %
 #16
-b11 <
-b11 I
-b11 g
-b11 B
-b11 S
-b11 D
+b11 =
 b11 K
+b11 s
+b11 D
+b11 U
+b11 F
+b11 M
 0#
 #17
 b10000 5
-b11 F
-b11 M
+b11 H
+b11 O
 #20
 1#
 #21
 b1100 2
-b11 k
+b11 w
 b1100 4
 b1000 !
-b1000 >
+b1000 ?
 #23
-b1000 X
-b1000 \
+b111 \
+b10 [
 b1000 b
-b11 h
-b1 e
-b10 f
-b10 =
-b10 ?
-b10 J
+b111 i
+b10 h
+b10 n
+b11 t
+b1 q
+b10 r
+b10 >
+b10 @
 b10 L
-b10 O
-b10 R
-b10 U
-b10 Y
+b10 N
+b10 Q
+b10 T
+b10 W
 b10 ]
+b10 c
+b10 j
 b11 (
 b11 1
 b1 /
@@ -395,99 +445,111 @@ b10100 5
 b1111000000110000000100000010 "
 b1111000000110000000100000010 %
 #24
-b1000 \
-b1000 X
+b0 [
 b1000 b
-b0 =
-b0 ?
-b0 J
+b0 h
+b0 n
+b0 >
+b0 @
 b0 L
-b0 O
-b0 R
-b0 U
-b0 Y
+b0 N
+b0 Q
+b0 T
+b0 W
 b0 ]
+b0 c
+b0 j
 1)
-b0 <
-b0 I
-b0 g
+b0 =
+b0 K
+b0 s
 b110 .
-b110 G
-b110 d
+b110 I
+b110 p
 08
 1*
-b10 B
-b10 S
 b10 D
-b10 K
+b10 U
+b10 F
+b10 M
 b1111 3
-b1111 c
+b1111 o
 0#
 #25
 0)
-b1111 <
-b1111 I
-b1111 g
-b1111 C
+b1111 =
+b1111 K
+b1111 s
+b11 [
+b111 \
+b1111 E
 b1111 _
 b1111 a
-b11 =
-b11 ?
-b11 J
+b11 h
+b111 i
+b11 n
+b11 >
+b11 @
 b11 L
-b11 O
-b11 R
-b11 U
-b11 Y
+b11 N
+b11 Q
+b11 T
+b11 W
 b11 ]
+b11 c
+b11 j
 b11 ,
-b101000 A
-b101000 W
-b1000 X
-b0 @
-b0 [
-b1000 \
+b0 B
+b0 Y
+b0 Z
 b1010000000 `
 b1000 b
-b0 B
-b0 S
+b0 A
+b0 e
+b0 g
+b10100000 C
+b10100000 l
+b10100000 m
 b0 D
-b0 K
-b11 9
-b11 r
-b101 :
-b101 H
-b101 N
-b101 Q
-b101 T
+b0 U
+b0 F
+b0 M
+b11 :
+b11 ~
+b101 ;
+b101 J
+b101 P
+b101 S
 b101 V
-b101 Z
+b101 X
 b101 ^
-b101 q
+b101 d
+b101 k
+b101 }
 b11000 5
 #26
-b1 E
-b1 P
-b11 D
-b11 K
+b1 G
+b1 R
+b11 F
+b11 M
 b11111101 +
-b111 B
-b111 S
+b111 D
+b111 U
 #27
-b1000 F
-b1000 M
+b1000 H
+b1000 O
 #28
 1#
 #29
 b10000 2
 b10000 4
 b1100 !
-b1100 >
-b1111 l
+b1100 ?
+b1111 x
 #31
-bx h
-bx e
-bx f
+bx t
+bx q
+bx r
 bx (
 bx 1
 bx /
@@ -497,72 +559,83 @@ b11100 5
 bx "
 bx %
 #32
-b11 <
-b11 I
-b11 g
+b11 =
+b11 K
+b11 s
 0*
 b0 .
-b0 G
-b0 d
+b0 I
+b0 p
 bx 3
-bx c
+bx o
 0#
 #33
-bx =
-bx ?
-bx J
+bx >
+bx @
 bx L
-bx O
-bx R
-bx U
-bx Y
+bx N
+bx Q
+bx T
+bx W
 bx ]
+bx c
+bx j
 bx ,
-b1000 X
-b0 A
-b0 W
-b0 @
+bx B
+bx Y
+b111 \
 b0 [
-b1000 \
-b0 C
+bx Z
+b0 E
 b0 _
 b0xxxxxxxx0000000 `
 b1000 b
 b0 a
-bx 9
-bx r
+bx A
+bx e
+b111 i
+b0 h
+xf
+bx g
+bx C
+bx l
+b0 n
+bx m
 bx :
-bx H
-bx N
-bx Q
-bx T
+bx ~
+bx ;
+bx J
+bx P
+bx S
 bx V
-bx Z
+bx X
 bx ^
-bx q
+bx d
+bx k
+bx }
 bx 5
 #34
 x)
-bx <
-bx I
-bx g
-bx D
+bx =
 bx K
-bx +
-bx B
-bx S
-bx E
-bx P
-#35
+bx s
 bx F
 bx M
+bx +
+bx D
+bx U
+bx G
+bx R
+#35
+bx H
+bx O
 #36
 1#
 #37
 b10100 2
 b10100 4
 b10000 !
-b10000 >
+b10000 ?
 #40
 0#
 #44
@@ -571,7 +644,7 @@ b10000 >
 b11000 2
 b11000 4
 b10100 !
-b10100 >
+b10100 ?
 #48
 0#
 #52
@@ -580,7 +653,7 @@ b10100 >
 b11100 2
 b11100 4
 b11000 !
-b11000 >
+b11000 ?
 #56
 0#
 #60
@@ -589,7 +662,7 @@ b11000 >
 b100000 2
 b100000 4
 b11100 !
-b11100 >
+b11100 ?
 #64
 0#
 #68
@@ -598,7 +671,7 @@ b11100 >
 b100100 2
 b100100 4
 b100000 !
-b100000 >
+b100000 ?
 #72
 0#
 #76
@@ -607,7 +680,7 @@ b100000 >
 b101000 2
 b101000 4
 b100100 !
-b100100 >
+b100100 ?
 #80
 0#
 #84
@@ -616,7 +689,7 @@ b100100 >
 b101100 2
 b101100 4
 b101000 !
-b101000 >
+b101000 ?
 #88
 0#
 #92
@@ -625,7 +698,7 @@ b101000 >
 b110000 2
 b110000 4
 b101100 !
-b101100 >
+b101100 ?
 #96
 0#
 #100
@@ -634,7 +707,7 @@ b101100 >
 b110100 2
 b110100 4
 b110000 !
-b110000 >
+b110000 ?
 #104
 0#
 #108
@@ -643,7 +716,7 @@ b110000 >
 b111000 2
 b111000 4
 b110100 !
-b110100 >
+b110100 ?
 #112
 0#
 #116
@@ -652,7 +725,7 @@ b110100 >
 b111100 2
 b111100 4
 b111000 !
-b111000 >
+b111000 ?
 #120
 0#
 #124
@@ -661,7 +734,7 @@ b111000 >
 b1000000 2
 b1000000 4
 b111100 !
-b111100 >
+b111100 ?
 #128
 0#
 #132
@@ -670,7 +743,7 @@ b111100 >
 b1000100 2
 b1000100 4
 b1000000 !
-b1000000 >
+b1000000 ?
 #136
 0#
 #140
@@ -679,7 +752,7 @@ b1000000 >
 b1001000 2
 b1001000 4
 b1000100 !
-b1000100 >
+b1000100 ?
 #144
 0#
 #148
@@ -688,7 +761,7 @@ b1000100 >
 b1001100 2
 b1001100 4
 b1001000 !
-b1001000 >
+b1001000 ?
 #152
 0#
 #156
@@ -697,7 +770,7 @@ b1001000 >
 b1010000 2
 b1010000 4
 b1001100 !
-b1001100 >
+b1001100 ?
 #160
 0#
 #164
@@ -706,7 +779,7 @@ b1001100 >
 b1010100 2
 b1010100 4
 b1010000 !
-b1010000 >
+b1010000 ?
 #168
 0#
 #172
@@ -715,7 +788,7 @@ b1010000 >
 b1011000 2
 b1011000 4
 b1010100 !
-b1010100 >
+b1010100 ?
 #176
 0#
 #180
@@ -724,7 +797,7 @@ b1010100 >
 b1011100 2
 b1011100 4
 b1011000 !
-b1011000 >
+b1011000 ?
 #184
 0#
 #188
@@ -733,7 +806,7 @@ b1011000 >
 b1100000 2
 b1100000 4
 b1011100 !
-b1011100 >
+b1011100 ?
 #192
 0#
 #196
@@ -742,7 +815,7 @@ b1011100 >
 b1100100 2
 b1100100 4
 b1100000 !
-b1100000 >
+b1100000 ?
 #200
 0#
 #204
@@ -751,7 +824,7 @@ b1100000 >
 b1101000 2
 b1101000 4
 b1100100 !
-b1100100 >
+b1100100 ?
 #208
 0#
 #212
@@ -760,7 +833,7 @@ b1100100 >
 b1101100 2
 b1101100 4
 b1101000 !
-b1101000 >
+b1101000 ?
 #216
 0#
 #220
@@ -769,7 +842,7 @@ b1101000 >
 b1110000 2
 b1110000 4
 b1101100 !
-b1101100 >
+b1101100 ?
 #224
 0#
 #228
@@ -778,7 +851,7 @@ b1101100 >
 b1110100 2
 b1110100 4
 b1110000 !
-b1110000 >
+b1110000 ?
 #232
 0#
 #236
@@ -787,7 +860,7 @@ b1110000 >
 b1111000 2
 b1111000 4
 b1110100 !
-b1110100 >
+b1110100 ?
 #240
 0#
 #244
@@ -796,7 +869,7 @@ b1110100 >
 b1111100 2
 b1111100 4
 b1111000 !
-b1111000 >
+b1111000 ?
 #248
 0#
 #252
@@ -805,7 +878,7 @@ b1111000 >
 b10000000 2
 b10000000 4
 b1111100 !
-b1111100 >
+b1111100 ?
 #256
 0#
 #260
@@ -814,7 +887,7 @@ b1111100 >
 b10000100 2
 b10000100 4
 b10000000 !
-b10000000 >
+b10000000 ?
 #264
 0#
 #268
@@ -823,7 +896,7 @@ b10000000 >
 b10001000 2
 b10001000 4
 b10000100 !
-b10000100 >
+b10000100 ?
 #272
 0#
 #276
@@ -832,7 +905,7 @@ b10000100 >
 b10001100 2
 b10001100 4
 b10001000 !
-b10001000 >
+b10001000 ?
 #280
 0#
 #284
@@ -841,7 +914,7 @@ b10001000 >
 b10010000 2
 b10010000 4
 b10001100 !
-b10001100 >
+b10001100 ?
 #288
 0#
 #292
@@ -850,7 +923,7 @@ b10001100 >
 b10010100 2
 b10010100 4
 b10010000 !
-b10010000 >
+b10010000 ?
 #296
 0#
 #300
@@ -859,7 +932,7 @@ b10010000 >
 b10011000 2
 b10011000 4
 b10010100 !
-b10010100 >
+b10010100 ?
 #304
 0#
 #308
@@ -868,7 +941,7 @@ b10010100 >
 b10011100 2
 b10011100 4
 b10011000 !
-b10011000 >
+b10011000 ?
 #312
 0#
 #316
@@ -877,7 +950,7 @@ b10011000 >
 b10100000 2
 b10100000 4
 b10011100 !
-b10011100 >
+b10011100 ?
 #320
 0#
 #324
@@ -886,7 +959,7 @@ b10011100 >
 b10100100 2
 b10100100 4
 b10100000 !
-b10100000 >
+b10100000 ?
 #328
 0#
 #332
@@ -895,7 +968,7 @@ b10100000 >
 b10101000 2
 b10101000 4
 b10100100 !
-b10100100 >
+b10100100 ?
 #336
 0#
 #340
@@ -904,7 +977,7 @@ b10100100 >
 b10101100 2
 b10101100 4
 b10101000 !
-b10101000 >
+b10101000 ?
 #344
 0#
 #348
@@ -913,7 +986,7 @@ b10101000 >
 b10110000 2
 b10110000 4
 b10101100 !
-b10101100 >
+b10101100 ?
 #352
 0#
 #356
@@ -922,7 +995,7 @@ b10101100 >
 b10110100 2
 b10110100 4
 b10110000 !
-b10110000 >
+b10110000 ?
 #360
 0#
 #364
@@ -931,7 +1004,7 @@ b10110000 >
 b10111000 2
 b10111000 4
 b10110100 !
-b10110100 >
+b10110100 ?
 #368
 0#
 #372
@@ -940,7 +1013,7 @@ b10110100 >
 b10111100 2
 b10111100 4
 b10111000 !
-b10111000 >
+b10111000 ?
 #376
 0#
 #380
@@ -949,7 +1022,7 @@ b10111000 >
 b11000000 2
 b11000000 4
 b10111100 !
-b10111100 >
+b10111100 ?
 #384
 0#
 #388
@@ -958,7 +1031,7 @@ b10111100 >
 b11000100 2
 b11000100 4
 b11000000 !
-b11000000 >
+b11000000 ?
 #392
 0#
 #396
@@ -967,7 +1040,7 @@ b11000000 >
 b11001000 2
 b11001000 4
 b11000100 !
-b11000100 >
+b11000100 ?
 #400
 0#
 #404
@@ -976,7 +1049,7 @@ b11000100 >
 b11001100 2
 b11001100 4
 b11001000 !
-b11001000 >
+b11001000 ?
 #408
 0#
 #412
@@ -985,7 +1058,7 @@ b11001000 >
 b11010000 2
 b11010000 4
 b11001100 !
-b11001100 >
+b11001100 ?
 #416
 0#
 #420
@@ -994,7 +1067,7 @@ b11001100 >
 b11010100 2
 b11010100 4
 b11010000 !
-b11010000 >
+b11010000 ?
 #424
 0#
 #428
@@ -1003,7 +1076,7 @@ b11010000 >
 b11011000 2
 b11011000 4
 b11010100 !
-b11010100 >
+b11010100 ?
 #432
 0#
 #436
@@ -1012,7 +1085,7 @@ b11010100 >
 b11011100 2
 b11011100 4
 b11011000 !
-b11011000 >
+b11011000 ?
 #440
 0#
 #444
@@ -1021,7 +1094,7 @@ b11011000 >
 b11100000 2
 b11100000 4
 b11011100 !
-b11011100 >
+b11011100 ?
 #448
 0#
 #452
@@ -1030,7 +1103,7 @@ b11011100 >
 b11100100 2
 b11100100 4
 b11100000 !
-b11100000 >
+b11100000 ?
 #456
 0#
 #460
@@ -1039,7 +1112,7 @@ b11100000 >
 b11101000 2
 b11101000 4
 b11100100 !
-b11100100 >
+b11100100 ?
 #464
 0#
 #468
@@ -1048,7 +1121,7 @@ b11100100 >
 b11101100 2
 b11101100 4
 b11101000 !
-b11101000 >
+b11101000 ?
 #472
 0#
 #476
@@ -1057,7 +1130,7 @@ b11101000 >
 b11110000 2
 b11110000 4
 b11101100 !
-b11101100 >
+b11101100 ?
 #480
 0#
 #484
@@ -1066,7 +1139,7 @@ b11101100 >
 b11110100 2
 b11110100 4
 b11110000 !
-b11110000 >
+b11110000 ?
 #488
 0#
 #492
@@ -1075,7 +1148,7 @@ b11110000 >
 b11111000 2
 b11111000 4
 b11110100 !
-b11110100 >
+b11110100 ?
 #496
 0#
 #500
@@ -1084,7 +1157,7 @@ b11110100 >
 b11111100 2
 b11111100 4
 b11111000 !
-b11111000 >
+b11111000 ?
 #504
 0#
 #508
@@ -1093,5 +1166,5 @@ b11111000 >
 b100000000 2
 b100000000 4
 b11111100 !
-b11111100 >
+b11111100 ?
 #510
