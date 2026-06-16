@@ -1,0 +1,3 @@
+loadi 1 0x05
+loadi 2 0x03
+mult  3 1 2

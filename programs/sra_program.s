@@ -1,0 +1,5 @@
+loadi 1 0x90
+
+sra 2 1 0x01
+
+sra 3 1 0x02
