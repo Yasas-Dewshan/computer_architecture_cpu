@@ -166,7 +166,7 @@ always @(*) begin
         // sra
         8'b00010000: begin
 
-            select = 3'b110;
+            select = 3'b111;
             write_enable = 1'b1;
 
         end
