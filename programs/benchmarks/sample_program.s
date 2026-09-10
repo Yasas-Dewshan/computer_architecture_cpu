@@ -1,0 +1,15 @@
+//This is a sample assembly program for CO2070 Lab 3
+loadi 4 0x05    // r4 = 5
+loadi 2 0x09    // r2 = 9
+add 6 4 2       // r6 = r4 + r2
+
+// r0 = r6
+mov 0 6
+
+// r1 = 1
+loadi 1 0x01
+
+// r2 = r2 + r1 (r2++)
+add 2 2 1
+
+//j 0xFB		// jump to line 4

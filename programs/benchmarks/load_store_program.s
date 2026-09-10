@@ -1,0 +1,14 @@
+loadi 1 0x14
+
+loadi 2 0x01
+
+swi 1 0x01
+
+lwi 2 0x01
+
+
+lwd 3 2
+
+loadi 1 0x10
+
+swd 1 2
