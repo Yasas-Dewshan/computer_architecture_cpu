@@ -222,4 +222,4 @@ Individual sub-modules can be verified independently using their dedicated testb
 - **Yasas Dewshan** (E/22/074)  
   Department of Computer Engineering, Faculty of Engineering,  
   University of Peradeniya  
-  Course: CO2070 / CO222 Computer Architecture
+  Course: CO2070 Computer Architecture
